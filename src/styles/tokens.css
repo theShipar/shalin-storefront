@@ -1,0 +1,21 @@
+:root {
+  --paper: #f3f1eb;
+  --stone: #eae9e6;
+  --white: #fff;
+  --ink: #171916;
+  --muted: #62645e;
+  --line: #d6d6d0;
+  --indigo: #253d54;
+  --blue: #839eac;
+  --tape: #c6a16e;
+  --red: #b34232;
+  --gutter: clamp(20px, 3.3vw, 56px);
+  --header-height: 80px;
+  --font-ui: var(--font-geist), Arial, Helvetica, sans-serif;
+  --font-header: var(--font-clash), Arial, Helvetica, sans-serif;
+  --font-display: Georgia, "Times New Roman", serif;
+  --font-mono: "Courier New", monospace;
+  --motion: 200ms;
+  --layer-header: 20;
+  --layer-toast: 50;
+}

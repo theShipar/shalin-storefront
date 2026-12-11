@@ -1,0 +1,4369 @@
+{
+  "mock": true,
+  "currency": "BDT",
+  "products": [
+    {
+      "id": "photo-001",
+      "slug": "essential-raw-indigo",
+      "title": "Essential Raw Indigo",
+      "category": "jeans",
+      "fit": "Straight",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-001-v1",
+        "color": "Raw Indigo",
+        "priceMinor": 249000,
+        "materialId": "demo-denim",
+        "productPng": "assets/mock/products/photo-001.png",
+        "modelHover": "assets/mock/models/photo-001.png",
+        "skus": [
+          {
+            "id": "photo-001-28-30",
+            "waistLabel": 28,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-001-28-32",
+            "waistLabel": 28,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-001-30-30",
+            "waistLabel": 30,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-001-30-32",
+            "waistLabel": 30,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-001-32-30",
+            "waistLabel": 32,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-001-32-32",
+            "waistLabel": 32,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-001-34-30",
+            "waistLabel": 34,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-001-34-32",
+            "waistLabel": 34,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-001-36-30",
+            "waistLabel": 36,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-001-36-32",
+            "waistLabel": 36,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005",
+        "photo-006"
+      ],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-002",
+      "slug": "clean-black",
+      "title": "Clean Black",
+      "category": "jeans",
+      "fit": "Slim",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-002-v1",
+        "color": "Black",
+        "priceMinor": 249000,
+        "materialId": "demo-denim",
+        "productPng": "assets/mock/products/photo-002.png",
+        "modelHover": "assets/mock/models/photo-002.png",
+        "skus": [
+          {
+            "id": "photo-002-28-30",
+            "waistLabel": 28,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-002-28-32",
+            "waistLabel": 28,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-002-30-30",
+            "waistLabel": 30,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-002-30-32",
+            "waistLabel": 30,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-002-32-30",
+            "waistLabel": 32,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-002-32-32",
+            "waistLabel": 32,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-002-34-30",
+            "waistLabel": 34,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-002-34-32",
+            "waistLabel": 34,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-002-36-30",
+            "waistLabel": 36,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-002-36-32",
+            "waistLabel": 36,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-001",
+        "photo-003",
+        "photo-004",
+        "photo-005",
+        "photo-006"
+      ],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-003",
+      "slug": "faded-blue-straight",
+      "title": "Faded Blue Straight",
+      "category": "jeans",
+      "fit": "Straight",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-003-v1",
+        "color": "Vintage Blue",
+        "priceMinor": 249000,
+        "materialId": "demo-denim",
+        "productPng": "assets/mock/products/photo-003.png",
+        "modelHover": "assets/mock/models/photo-003.png",
+        "skus": [
+          {
+            "id": "photo-003-28-30",
+            "waistLabel": 28,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-003-28-32",
+            "waistLabel": 28,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-003-30-30",
+            "waistLabel": 30,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-003-30-32",
+            "waistLabel": 30,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-003-32-30",
+            "waistLabel": 32,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-003-32-32",
+            "waistLabel": 32,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-003-34-30",
+            "waistLabel": 34,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-003-34-32",
+            "waistLabel": 34,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-003-36-30",
+            "waistLabel": 36,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-003-36-32",
+            "waistLabel": 36,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-001",
+        "photo-002",
+        "photo-004",
+        "photo-005",
+        "photo-006"
+      ],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-004",
+      "slug": "washed-relaxed-denim",
+      "title": "Washed Relaxed Denim",
+      "category": "jeans",
+      "fit": "Relaxed",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-004-v1",
+        "color": "Washed Blue",
+        "priceMinor": 249000,
+        "materialId": "demo-denim",
+        "productPng": "assets/mock/products/photo-004.png",
+        "modelHover": "assets/mock/models/photo-004.png",
+        "skus": [
+          {
+            "id": "photo-004-28-30",
+            "waistLabel": 28,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-004-28-32",
+            "waistLabel": 28,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-004-30-30",
+            "waistLabel": 30,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-004-30-32",
+            "waistLabel": 30,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-004-32-30",
+            "waistLabel": 32,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-004-32-32",
+            "waistLabel": 32,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-004-34-30",
+            "waistLabel": 34,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-004-34-32",
+            "waistLabel": 34,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-004-36-30",
+            "waistLabel": 36,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-004-36-32",
+            "waistLabel": 36,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-005",
+        "photo-006"
+      ],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-005",
+      "slug": "studio-wide-leg",
+      "title": "Studio Wide Leg",
+      "category": "jeans",
+      "fit": "Wide-Leg",
+      "gender": "female",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "female",
+      "variant": {
+        "id": "photo-005-v1",
+        "color": "Dark Indigo",
+        "priceMinor": 249000,
+        "materialId": "demo-denim",
+        "productPng": "assets/mock/products/photo-005.png",
+        "modelHover": "assets/mock/models/photo-005.png",
+        "skus": [
+          {
+            "id": "photo-005-28-30",
+            "waistLabel": 28,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-005-28-32",
+            "waistLabel": 28,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-005-30-30",
+            "waistLabel": 30,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-005-30-32",
+            "waistLabel": 30,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-005-32-30",
+            "waistLabel": 32,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-005-32-32",
+            "waistLabel": 32,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-005-34-30",
+            "waistLabel": 34,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-005-34-32",
+            "waistLabel": 34,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-005-36-30",
+            "waistLabel": 36,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-005-36-32",
+            "waistLabel": 36,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-006"
+      ],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-006",
+      "slug": "vintage-everyday-straight",
+      "title": "Vintage Everyday Straight",
+      "category": "jeans",
+      "fit": "Straight",
+      "gender": "female",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "female",
+      "variant": {
+        "id": "photo-006-v1",
+        "color": "Light Blue",
+        "priceMinor": 249000,
+        "materialId": "demo-denim",
+        "productPng": "assets/mock/products/photo-006.png",
+        "modelHover": "assets/mock/models/photo-006.png",
+        "skus": [
+          {
+            "id": "photo-006-28-30",
+            "waistLabel": 28,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-006-28-32",
+            "waistLabel": 28,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-006-30-30",
+            "waistLabel": 30,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-006-30-32",
+            "waistLabel": 30,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-006-32-30",
+            "waistLabel": 32,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-006-32-32",
+            "waistLabel": 32,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-006-34-30",
+            "waistLabel": 34,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-006-34-32",
+            "waistLabel": 34,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-006-36-30",
+            "waistLabel": 36,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-006-36-32",
+            "waistLabel": 36,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-007",
+      "slug": "charcoal-barrel-denim",
+      "title": "Charcoal Barrel Denim",
+      "category": "jeans",
+      "fit": "Barrel",
+      "gender": "female",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "female",
+      "variant": {
+        "id": "photo-007-v1",
+        "color": "Washed Black",
+        "priceMinor": 249000,
+        "materialId": "demo-denim",
+        "productPng": "assets/mock/products/photo-007.png",
+        "modelHover": "assets/mock/models/photo-007.png",
+        "skus": [
+          {
+            "id": "photo-007-28-30",
+            "waistLabel": 28,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-007-28-32",
+            "waistLabel": 28,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-007-30-30",
+            "waistLabel": 30,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-007-30-32",
+            "waistLabel": 30,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-007-32-30",
+            "waistLabel": 32,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-007-32-32",
+            "waistLabel": 32,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-007-34-30",
+            "waistLabel": 34,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-007-34-32",
+            "waistLabel": 34,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-007-36-30",
+            "waistLabel": 36,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-007-36-32",
+            "waistLabel": 36,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-008",
+      "slug": "blue-flare",
+      "title": "Blue Flare",
+      "category": "jeans",
+      "fit": "Flared",
+      "gender": "female",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "female",
+      "variant": {
+        "id": "photo-008-v1",
+        "color": "Medium Blue",
+        "priceMinor": 249000,
+        "materialId": "demo-denim",
+        "productPng": "assets/mock/products/photo-008.png",
+        "modelHover": "assets/mock/models/photo-008.png",
+        "skus": [
+          {
+            "id": "photo-008-28-30",
+            "waistLabel": 28,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-008-28-32",
+            "waistLabel": 28,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-008-30-30",
+            "waistLabel": 30,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-008-30-32",
+            "waistLabel": 30,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-008-32-30",
+            "waistLabel": 32,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-008-32-32",
+            "waistLabel": 32,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-008-34-30",
+            "waistLabel": 34,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-008-34-32",
+            "waistLabel": 34,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-008-36-30",
+            "waistLabel": 36,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-008-36-32",
+            "waistLabel": 36,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-009",
+      "slug": "ecru-relaxed",
+      "title": "Ecru Relaxed",
+      "category": "jeans",
+      "fit": "Relaxed",
+      "gender": "female",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "female",
+      "variant": {
+        "id": "photo-009-v1",
+        "color": "Ecru",
+        "priceMinor": 249000,
+        "materialId": "demo-denim",
+        "productPng": "assets/mock/products/photo-009.png",
+        "modelHover": "assets/mock/models/photo-009.png",
+        "skus": [
+          {
+            "id": "photo-009-28-30",
+            "waistLabel": 28,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-009-28-32",
+            "waistLabel": 28,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-009-30-30",
+            "waistLabel": 30,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-009-30-32",
+            "waistLabel": 30,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-009-32-30",
+            "waistLabel": 32,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-009-32-32",
+            "waistLabel": 32,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-009-34-30",
+            "waistLabel": 34,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-009-34-32",
+            "waistLabel": 34,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-009-36-30",
+            "waistLabel": 36,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-009-36-32",
+            "waistLabel": 36,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-010",
+      "slug": "classic-mid-blue",
+      "title": "Classic Mid Blue",
+      "category": "jeans",
+      "fit": "Regular",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-010-v1",
+        "color": "Medium Blue",
+        "priceMinor": 249000,
+        "materialId": "demo-denim",
+        "productPng": "assets/mock/products/photo-010.png",
+        "modelHover": "assets/mock/models/photo-010.png",
+        "skus": [
+          {
+            "id": "photo-010-28-30",
+            "waistLabel": 28,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-010-28-32",
+            "waistLabel": 28,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-010-30-30",
+            "waistLabel": 30,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-010-30-32",
+            "waistLabel": 30,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-010-32-30",
+            "waistLabel": 32,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-010-32-32",
+            "waistLabel": 32,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-010-34-30",
+            "waistLabel": 34,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-010-34-32",
+            "waistLabel": 34,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-010-36-30",
+            "waistLabel": 36,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-010-36-32",
+            "waistLabel": 36,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-011",
+      "slug": "dark-rinse-loose",
+      "title": "Dark Rinse Loose",
+      "category": "jeans",
+      "fit": "Loose",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-011-v1",
+        "color": "Dark Indigo",
+        "priceMinor": 249000,
+        "materialId": "demo-denim",
+        "productPng": "assets/mock/products/photo-011.png",
+        "modelHover": "assets/mock/models/photo-011.png",
+        "skus": [
+          {
+            "id": "photo-011-28-30",
+            "waistLabel": 28,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-011-28-32",
+            "waistLabel": 28,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-011-30-30",
+            "waistLabel": 30,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-011-30-32",
+            "waistLabel": 30,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-011-32-30",
+            "waistLabel": 32,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-011-32-32",
+            "waistLabel": 32,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-011-34-30",
+            "waistLabel": 34,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-011-34-32",
+            "waistLabel": 34,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-011-36-30",
+            "waistLabel": 36,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-011-36-32",
+            "waistLabel": 36,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-012",
+      "slug": "ice-wash-baggy",
+      "title": "Ice Wash Baggy",
+      "category": "jeans",
+      "fit": "Baggy",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-012-v1",
+        "color": "Ice Blue",
+        "priceMinor": 249000,
+        "materialId": "demo-denim",
+        "productPng": "assets/mock/products/photo-012.png",
+        "modelHover": "assets/mock/models/photo-012.png",
+        "skus": [
+          {
+            "id": "photo-012-28-30",
+            "waistLabel": 28,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-012-28-32",
+            "waistLabel": 28,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-012-30-30",
+            "waistLabel": 30,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-012-30-32",
+            "waistLabel": 30,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-012-32-30",
+            "waistLabel": 32,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-012-32-32",
+            "waistLabel": 32,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-012-34-30",
+            "waistLabel": 34,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-012-34-32",
+            "waistLabel": 34,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-012-36-30",
+            "waistLabel": 36,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-012-36-32",
+            "waistLabel": 36,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-013",
+      "slug": "faded-black-loose",
+      "title": "Faded Black Loose",
+      "category": "jeans",
+      "fit": "Loose",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-013-v1",
+        "color": "Charcoal",
+        "priceMinor": 249000,
+        "materialId": "demo-denim",
+        "productPng": "assets/mock/products/photo-013.png",
+        "modelHover": "assets/mock/models/photo-013.png",
+        "skus": [
+          {
+            "id": "photo-013-28-30",
+            "waistLabel": 28,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-013-28-32",
+            "waistLabel": 28,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-013-30-30",
+            "waistLabel": 30,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-013-30-32",
+            "waistLabel": 30,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-013-32-30",
+            "waistLabel": 32,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-013-32-32",
+            "waistLabel": 32,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-013-34-30",
+            "waistLabel": 34,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-013-34-32",
+            "waistLabel": 34,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-013-36-30",
+            "waistLabel": 36,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-013-36-32",
+            "waistLabel": 36,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-014",
+      "slug": "olive-utility-cargo",
+      "title": "Olive Utility Cargo",
+      "category": "cargo-pants",
+      "fit": "Relaxed",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-014-v1",
+        "color": "Olive",
+        "priceMinor": 199000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-014.png",
+        "modelHover": "assets/mock/models/photo-014.png",
+        "skus": [
+          {
+            "id": "photo-014-28",
+            "waistLabel": 28,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-014-30",
+            "waistLabel": 30,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-014-32",
+            "waistLabel": 32,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-014-34",
+            "waistLabel": 34,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-014-36",
+            "waistLabel": 36,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-034"
+      ],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-015",
+      "slug": "sand-cargo",
+      "title": "Sand Cargo",
+      "category": "cargo-pants",
+      "fit": "Relaxed",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "needs-retouch",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-015-v1",
+        "color": "Sand",
+        "priceMinor": 199000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-015.png",
+        "modelHover": "assets/mock/models/photo-015.png",
+        "skus": [
+          {
+            "id": "photo-015-28",
+            "waistLabel": 28,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-015-30",
+            "waistLabel": 30,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-015-32",
+            "waistLabel": 32,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-015-34",
+            "waistLabel": 34,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-015-36",
+            "waistLabel": 36,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-014",
+        "photo-034"
+      ],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-016",
+      "slug": "charcoal-pleated-trouser",
+      "title": "Charcoal Pleated Trouser",
+      "category": "trousers",
+      "fit": "Wide-Leg",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-016-v1",
+        "color": "Charcoal",
+        "priceMinor": 199000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-016.png",
+        "modelHover": "assets/mock/models/photo-016.png",
+        "skus": [
+          {
+            "id": "photo-016-28",
+            "waistLabel": 28,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-016-30",
+            "waistLabel": 30,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-016-32",
+            "waistLabel": 32,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-016-34",
+            "waistLabel": 34,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-016-36",
+            "waistLabel": 36,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-035"
+      ],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-017",
+      "slug": "black-cuffed-jogger",
+      "title": "Black Cuffed Jogger",
+      "category": "joggers",
+      "fit": "Relaxed",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-017-v1",
+        "color": "Black",
+        "priceMinor": 199000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-017.png",
+        "modelHover": "assets/mock/models/photo-017.png",
+        "skus": [
+          {
+            "id": "photo-017-28",
+            "waistLabel": 28,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-017-30",
+            "waistLabel": 30,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-017-32",
+            "waistLabel": 32,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-017-34",
+            "waistLabel": 34,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-017-36",
+            "waistLabel": 36,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-018",
+      "slug": "cream-essential-tee",
+      "title": "Cream Essential Tee",
+      "category": "t-shirts",
+      "fit": "Regular",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-018-v1",
+        "color": "Cream",
+        "priceMinor": 119000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-018.png",
+        "modelHover": "assets/mock/models/photo-018.png",
+        "skus": [
+          {
+            "id": "photo-018-XS",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XS",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-018-S",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "S",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-018-M",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "M",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-018-L",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "L",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-018-XL",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XL",
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-019",
+        "photo-039",
+        "photo-040"
+      ],
+      "completeLook": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ]
+    },
+    {
+      "id": "photo-019",
+      "slug": "black-box-tee",
+      "title": "Black Box Tee",
+      "category": "t-shirts",
+      "fit": "Boxy",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-019-v1",
+        "color": "Black",
+        "priceMinor": 119000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-019.png",
+        "modelHover": "assets/mock/models/photo-019.png",
+        "skus": [
+          {
+            "id": "photo-019-XS",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XS",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-019-S",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "S",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-019-M",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "M",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-019-L",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "L",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-019-XL",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XL",
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-018",
+        "photo-039",
+        "photo-040"
+      ],
+      "completeLook": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ]
+    },
+    {
+      "id": "photo-020",
+      "slug": "midnight-pullover",
+      "title": "Midnight Pullover",
+      "category": "hoodies",
+      "fit": "Relaxed",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-020-v1",
+        "color": "Navy",
+        "priceMinor": 199000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-020.png",
+        "modelHover": "assets/mock/models/photo-020.png",
+        "skus": [
+          {
+            "id": "photo-020-XS",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XS",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-020-S",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "S",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-020-M",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "M",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-020-L",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "L",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-020-XL",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XL",
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-021"
+      ],
+      "completeLook": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ]
+    },
+    {
+      "id": "photo-021",
+      "slug": "heather-grey-hoodie",
+      "title": "Heather Grey Hoodie",
+      "category": "hoodies",
+      "fit": "Relaxed",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-021-v1",
+        "color": "Heather Grey",
+        "priceMinor": 199000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-021.png",
+        "modelHover": "assets/mock/models/photo-021.png",
+        "skus": [
+          {
+            "id": "photo-021-XS",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XS",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-021-S",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "S",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-021-M",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "M",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-021-L",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "L",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-021-XL",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XL",
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-020"
+      ],
+      "completeLook": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ]
+    },
+    {
+      "id": "photo-022",
+      "slug": "classic-trucker",
+      "title": "Classic Trucker",
+      "category": "denim-jackets",
+      "fit": "Regular",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-022-v1",
+        "color": "Mid Blue",
+        "priceMinor": 329000,
+        "materialId": "demo-denim",
+        "productPng": "assets/mock/products/photo-022.png",
+        "modelHover": "assets/mock/models/photo-022.png",
+        "skus": [
+          {
+            "id": "photo-022-XS",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XS",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-022-S",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "S",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-022-M",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "M",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-022-L",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "L",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-022-XL",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XL",
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [],
+      "completeLook": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ]
+    },
+    {
+      "id": "photo-023",
+      "slug": "olive-utility-overshirt",
+      "title": "Olive Utility Overshirt",
+      "category": "overshirts",
+      "fit": "Regular",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-023-v1",
+        "color": "Olive",
+        "priceMinor": 119000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-023.png",
+        "modelHover": "assets/mock/models/photo-023.png",
+        "skus": [
+          {
+            "id": "photo-023-XS",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XS",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-023-S",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "S",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-023-M",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "M",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-023-L",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "L",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-023-XL",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XL",
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [],
+      "completeLook": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ]
+    },
+    {
+      "id": "photo-024",
+      "slug": "check-flannel",
+      "title": "Check Flannel",
+      "category": "casual-shirts",
+      "fit": "Relaxed",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-024-v1",
+        "color": "Tan Check",
+        "priceMinor": 119000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-024.png",
+        "modelHover": "assets/mock/models/photo-024.png",
+        "skus": [
+          {
+            "id": "photo-024-XS",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XS",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-024-S",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "S",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-024-M",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "M",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-024-L",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "L",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-024-XL",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XL",
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-025",
+        "photo-042"
+      ],
+      "completeLook": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ]
+    },
+    {
+      "id": "photo-025",
+      "slug": "midnight-button-down",
+      "title": "Midnight Button Down",
+      "category": "casual-shirts",
+      "fit": "Regular",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-025-v1",
+        "color": "Navy",
+        "priceMinor": 119000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-025.png",
+        "modelHover": "assets/mock/models/photo-025.png",
+        "skus": [
+          {
+            "id": "photo-025-XS",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XS",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-025-S",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "S",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-025-M",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "M",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-025-L",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "L",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-025-XL",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XL",
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-024",
+        "photo-042"
+      ],
+      "completeLook": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ]
+    },
+    {
+      "id": "photo-026",
+      "slug": "deep-indigo-relaxed",
+      "title": "Deep Indigo Relaxed",
+      "category": "jeans",
+      "fit": "Relaxed",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "needs-retouch",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-026-v1",
+        "color": "Deep Indigo",
+        "priceMinor": 249000,
+        "materialId": "demo-denim",
+        "productPng": "assets/mock/products/photo-026.png",
+        "modelHover": "assets/mock/models/photo-026.png",
+        "skus": [
+          {
+            "id": "photo-026-28-30",
+            "waistLabel": 28,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-026-28-32",
+            "waistLabel": 28,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-026-30-30",
+            "waistLabel": 30,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-026-30-32",
+            "waistLabel": 30,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-026-32-30",
+            "waistLabel": 32,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-026-32-32",
+            "waistLabel": 32,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-026-34-30",
+            "waistLabel": 34,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-026-34-32",
+            "waistLabel": 34,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-026-36-30",
+            "waistLabel": 36,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-026-36-32",
+            "waistLabel": 36,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-027",
+      "slug": "sun-faded-straight",
+      "title": "Sun Faded Straight",
+      "category": "jeans",
+      "fit": "Straight",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "needs-retouch",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-027-v1",
+        "color": "Faded Blue",
+        "priceMinor": 249000,
+        "materialId": "demo-denim",
+        "productPng": "assets/mock/products/photo-027.png",
+        "modelHover": "assets/mock/models/photo-027.png",
+        "skus": [
+          {
+            "id": "photo-027-28-30",
+            "waistLabel": 28,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-027-28-32",
+            "waistLabel": 28,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-027-30-30",
+            "waistLabel": 30,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-027-30-32",
+            "waistLabel": 30,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-027-32-30",
+            "waistLabel": 32,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-027-32-32",
+            "waistLabel": 32,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-027-34-30",
+            "waistLabel": 34,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-027-34-32",
+            "waistLabel": 34,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-027-36-30",
+            "waistLabel": 36,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-027-36-32",
+            "waistLabel": 36,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-028",
+      "slug": "coal-utility-cargo",
+      "title": "Coal Utility Cargo",
+      "category": "cargo-pants",
+      "fit": "Relaxed",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "needs-retouch",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-028-v1",
+        "color": "Coal Black",
+        "priceMinor": 199000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-028.png",
+        "modelHover": "assets/mock/models/photo-028.png",
+        "skus": [
+          {
+            "id": "photo-028-28",
+            "waistLabel": 28,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-028-30",
+            "waistLabel": 30,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-028-32",
+            "waistLabel": 32,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-028-34",
+            "waistLabel": 34,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-028-36",
+            "waistLabel": 36,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-014",
+        "photo-034"
+      ],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-029",
+      "slug": "bone-oversized-tee",
+      "title": "Bone Oversized Tee",
+      "category": "oversized-t-shirts",
+      "fit": "Oversized",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "needs-retouch",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-029-v1",
+        "color": "Bone",
+        "priceMinor": 119000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-029.png",
+        "modelHover": "assets/mock/models/photo-029.png",
+        "skus": [
+          {
+            "id": "photo-029-XS",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XS",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-029-S",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "S",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-029-M",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "M",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-029-L",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "L",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-029-XL",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XL",
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [],
+      "completeLook": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ]
+    },
+    {
+      "id": "photo-030",
+      "slug": "washed-blue-trucker",
+      "title": "Washed Blue Trucker",
+      "category": "denim-jackets",
+      "fit": "Regular",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "needs-retouch",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-030-v1",
+        "color": "Washed Blue",
+        "priceMinor": 329000,
+        "materialId": "demo-denim",
+        "productPng": "assets/mock/products/photo-030.png",
+        "modelHover": "assets/mock/models/photo-030.png",
+        "skus": [
+          {
+            "id": "photo-030-XS",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XS",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-030-S",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "S",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-030-M",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "M",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-030-L",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "L",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-030-XL",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XL",
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-022"
+      ],
+      "completeLook": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ]
+    },
+    {
+      "id": "photo-031",
+      "slug": "black-heavy-hoodie",
+      "title": "Black Heavy Hoodie",
+      "category": "hoodies",
+      "fit": "Oversized",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "needs-retouch",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-031-v1",
+        "color": "Black",
+        "priceMinor": 199000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-031.png",
+        "modelHover": "assets/mock/models/photo-031.png",
+        "skus": [
+          {
+            "id": "photo-031-XS",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XS",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-031-S",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "S",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-031-M",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "M",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-031-L",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "L",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-031-XL",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XL",
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-020",
+        "photo-021"
+      ],
+      "completeLook": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ]
+    },
+    {
+      "id": "photo-032",
+      "slug": "indigo-heritage-straight",
+      "title": "Indigo Heritage Straight",
+      "category": "jeans",
+      "fit": "Straight",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-032-v1",
+        "color": "Indigo",
+        "priceMinor": 249000,
+        "materialId": "demo-denim",
+        "productPng": "assets/mock/products/photo-032.png",
+        "modelHover": "assets/mock/models/photo-032.png",
+        "skus": [
+          {
+            "id": "photo-032-28-30",
+            "waistLabel": 28,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-032-28-32",
+            "waistLabel": 28,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-032-30-30",
+            "waistLabel": 30,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-032-30-32",
+            "waistLabel": 30,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-032-32-30",
+            "waistLabel": 32,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-032-32-32",
+            "waistLabel": 32,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-032-34-30",
+            "waistLabel": 34,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-032-34-32",
+            "waistLabel": 34,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-032-36-30",
+            "waistLabel": 36,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-032-36-32",
+            "waistLabel": 36,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-033",
+      "slug": "bleached-wide-denim",
+      "title": "Bleached Wide Denim",
+      "category": "jeans",
+      "fit": "Wide-Leg",
+      "gender": "female",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "female",
+      "variant": {
+        "id": "photo-033-v1",
+        "color": "Bleached Blue",
+        "priceMinor": 249000,
+        "materialId": "demo-denim",
+        "productPng": "assets/mock/products/photo-033.png",
+        "modelHover": "assets/mock/models/photo-033.png",
+        "skus": [
+          {
+            "id": "photo-033-28-30",
+            "waistLabel": 28,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-033-28-32",
+            "waistLabel": 28,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-033-30-30",
+            "waistLabel": 30,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-033-30-32",
+            "waistLabel": 30,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-033-32-30",
+            "waistLabel": 32,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-033-32-32",
+            "waistLabel": 32,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-033-34-30",
+            "waistLabel": 34,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-033-34-32",
+            "waistLabel": 34,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-033-36-30",
+            "waistLabel": 36,
+            "lengthLabel": 30,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-033-36-32",
+            "waistLabel": 36,
+            "lengthLabel": 32,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-034",
+      "slug": "black-pocket-cargo",
+      "title": "Black Pocket Cargo",
+      "category": "cargo-pants",
+      "fit": "Relaxed",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-034-v1",
+        "color": "Black",
+        "priceMinor": 199000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-034.png",
+        "modelHover": "assets/mock/models/photo-034.png",
+        "skus": [
+          {
+            "id": "photo-034-28",
+            "waistLabel": 28,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-034-30",
+            "waistLabel": 30,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-034-32",
+            "waistLabel": 32,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-034-34",
+            "waistLabel": 34,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-034-36",
+            "waistLabel": 36,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-014"
+      ],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-035",
+      "slug": "olive-drawstring-utility",
+      "title": "Olive Drawstring Utility",
+      "category": "trousers",
+      "fit": "Relaxed",
+      "gender": "female",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "female",
+      "variant": {
+        "id": "photo-035-v1",
+        "color": "Olive",
+        "priceMinor": 199000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-035.png",
+        "modelHover": "assets/mock/models/photo-035.png",
+        "skus": [
+          {
+            "id": "photo-035-28",
+            "waistLabel": 28,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-035-30",
+            "waistLabel": 30,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-035-32",
+            "waistLabel": 32,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-035-34",
+            "waistLabel": 34,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-035-36",
+            "waistLabel": 36,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-016"
+      ],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-036",
+      "slug": "heritage-denim-jacket",
+      "title": "Heritage Denim Jacket",
+      "category": "denim-jackets",
+      "fit": "Regular",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "needs-retouch",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-036-v1",
+        "color": "Blue",
+        "priceMinor": 329000,
+        "materialId": "demo-denim",
+        "productPng": "assets/mock/products/photo-036.png",
+        "modelHover": "assets/mock/models/photo-036.png",
+        "skus": [
+          {
+            "id": "photo-036-XS",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XS",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-036-S",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "S",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-036-M",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "M",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-036-L",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "L",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-036-XL",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XL",
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-022"
+      ],
+      "completeLook": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ]
+    },
+    {
+      "id": "photo-037",
+      "slug": "brown-collar-work-jacket",
+      "title": "Brown Collar Work Jacket",
+      "category": "lightweight-jackets",
+      "fit": "Boxy",
+      "gender": "female",
+      "mock": true,
+      "status": "published",
+      "assetReview": "needs-retouch",
+      "modelGender": "female",
+      "variant": {
+        "id": "photo-037-v1",
+        "color": "Brown",
+        "priceMinor": 329000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-037.png",
+        "modelHover": "assets/mock/models/photo-037.png",
+        "skus": [
+          {
+            "id": "photo-037-XS",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XS",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-037-S",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "S",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-037-M",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "M",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-037-L",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "L",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-037-XL",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XL",
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [],
+      "completeLook": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ]
+    },
+    {
+      "id": "photo-038",
+      "slug": "grey-classic-pullover",
+      "title": "Grey Classic Pullover",
+      "category": "hoodies",
+      "fit": "Regular",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "needs-retouch",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-038-v1",
+        "color": "Grey",
+        "priceMinor": 199000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-038.png",
+        "modelHover": "assets/mock/models/photo-038.png",
+        "skus": [
+          {
+            "id": "photo-038-XS",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XS",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-038-S",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "S",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-038-M",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "M",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-038-L",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "L",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-038-XL",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XL",
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-020",
+        "photo-021"
+      ],
+      "completeLook": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ]
+    },
+    {
+      "id": "photo-039",
+      "slug": "cream-graphic-tee",
+      "title": "Cream Graphic Tee",
+      "category": "t-shirts",
+      "fit": "Relaxed",
+      "gender": "female",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "female",
+      "variant": {
+        "id": "photo-039-v1",
+        "color": "Cream",
+        "priceMinor": 119000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-039.png",
+        "modelHover": "assets/mock/models/photo-039.png",
+        "skus": [
+          {
+            "id": "photo-039-XS",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XS",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-039-S",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "S",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-039-M",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "M",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-039-L",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "L",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-039-XL",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XL",
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-018",
+        "photo-019",
+        "photo-040"
+      ],
+      "completeLook": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ]
+    },
+    {
+      "id": "photo-040",
+      "slug": "navy-emblem-tee",
+      "title": "Navy Emblem Tee",
+      "category": "t-shirts",
+      "fit": "Regular",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-040-v1",
+        "color": "Navy",
+        "priceMinor": 119000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-040.png",
+        "modelHover": "assets/mock/models/photo-040.png",
+        "skus": [
+          {
+            "id": "photo-040-XS",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XS",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-040-S",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "S",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-040-M",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "M",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-040-L",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "L",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-040-XL",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XL",
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-018",
+        "photo-019",
+        "photo-039"
+      ],
+      "completeLook": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ]
+    },
+    {
+      "id": "photo-041",
+      "slug": "cream-button-overshirt",
+      "title": "Cream Button Overshirt",
+      "category": "overshirts",
+      "fit": "Relaxed",
+      "gender": "female",
+      "mock": true,
+      "status": "published",
+      "assetReview": "needs-retouch",
+      "modelGender": "female",
+      "variant": {
+        "id": "photo-041-v1",
+        "color": "Cream",
+        "priceMinor": 119000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-041.png",
+        "modelHover": "assets/mock/models/photo-041.png",
+        "skus": [
+          {
+            "id": "photo-041-XS",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XS",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-041-S",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "S",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-041-M",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "M",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-041-L",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "L",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-041-XL",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XL",
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-023"
+      ],
+      "completeLook": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ]
+    },
+    {
+      "id": "photo-042",
+      "slug": "heritage-check-shirt",
+      "title": "Heritage Check Shirt",
+      "category": "casual-shirts",
+      "fit": "Regular",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-042-v1",
+        "color": "Brown Check",
+        "priceMinor": 119000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-042.png",
+        "modelHover": "assets/mock/models/photo-042.png",
+        "skus": [
+          {
+            "id": "photo-042-XS",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XS",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-042-S",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "S",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-042-M",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "M",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-042-L",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "L",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-042-XL",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XL",
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-024",
+        "photo-025"
+      ],
+      "completeLook": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ]
+    },
+    {
+      "id": "photo-043",
+      "slug": "black-piped-track-jacket",
+      "title": "Black Piped Track Jacket",
+      "category": "lightweight-jackets",
+      "fit": "Regular",
+      "gender": "female",
+      "mock": true,
+      "status": "published",
+      "assetReview": "needs-retouch",
+      "modelGender": "female",
+      "variant": {
+        "id": "photo-043-v1",
+        "color": "Black",
+        "priceMinor": 329000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-043.png",
+        "modelHover": "assets/mock/models/photo-043.png",
+        "skus": [
+          {
+            "id": "photo-043-XS",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XS",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-043-S",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "S",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-043-M",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "M",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-043-L",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "L",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-043-XL",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XL",
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [],
+      "completeLook": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ]
+    },
+    {
+      "id": "photo-044",
+      "slug": "washed-denim-shorts",
+      "title": "Washed Denim Shorts",
+      "category": "shorts",
+      "fit": "Regular",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "needs-retouch",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-044-v1",
+        "color": "Washed Grey",
+        "priceMinor": 199000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-044.png",
+        "modelHover": "assets/mock/models/photo-044.png",
+        "skus": [
+          {
+            "id": "photo-044-28",
+            "waistLabel": 28,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-044-30",
+            "waistLabel": 30,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-044-32",
+            "waistLabel": 32,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-044-34",
+            "waistLabel": 34,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-044-36",
+            "waistLabel": 36,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-045"
+      ],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-045",
+      "slug": "grey-sweat-shorts",
+      "title": "Grey Sweat Shorts",
+      "category": "shorts",
+      "fit": "Relaxed",
+      "gender": "female",
+      "mock": true,
+      "status": "published",
+      "assetReview": "preview-ready",
+      "modelGender": "female",
+      "variant": {
+        "id": "photo-045-v1",
+        "color": "Light Grey",
+        "priceMinor": 199000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-045.png",
+        "modelHover": "assets/mock/models/photo-045.png",
+        "skus": [
+          {
+            "id": "photo-045-28",
+            "waistLabel": 28,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-045-30",
+            "waistLabel": 30,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-045-32",
+            "waistLabel": 32,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-045-34",
+            "waistLabel": 34,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-045-36",
+            "waistLabel": 36,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-046",
+      "slug": "indigo-denim-skirt",
+      "title": "Indigo Denim Skirt",
+      "category": "skirts",
+      "fit": "Straight",
+      "gender": "female",
+      "mock": true,
+      "status": "published",
+      "assetReview": "needs-retouch",
+      "modelGender": "female",
+      "variant": {
+        "id": "photo-046-v1",
+        "color": "Indigo",
+        "priceMinor": 199000,
+        "materialId": "demo-denim",
+        "productPng": "assets/mock/products/photo-046.png",
+        "modelHover": "assets/mock/models/photo-046.png",
+        "skus": [
+          {
+            "id": "photo-046-28",
+            "waistLabel": 28,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-046-30",
+            "waistLabel": 30,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-046-32",
+            "waistLabel": 32,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-046-34",
+            "waistLabel": 34,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-046-36",
+            "waistLabel": 36,
+            "lengthLabel": null,
+            "standardSize": null,
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [],
+      "completeLook": [
+        "photo-018",
+        "photo-019",
+        "photo-020",
+        "photo-021",
+        "photo-022"
+      ]
+    },
+    {
+      "id": "photo-047",
+      "slug": "white-rib-tank",
+      "title": "White Rib Tank",
+      "category": "tank-tops",
+      "fit": "Fitted",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "needs-retouch",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-047-v1",
+        "color": "White",
+        "priceMinor": 119000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-047.png",
+        "modelHover": "assets/mock/models/photo-047.png",
+        "skus": [
+          {
+            "id": "photo-047-XS",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XS",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-047-S",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "S",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-047-M",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "M",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-047-L",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "L",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-047-XL",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XL",
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [],
+      "completeLook": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ]
+    },
+    {
+      "id": "photo-048",
+      "slug": "brown-leather-bomber",
+      "title": "Brown Leather Bomber",
+      "category": "bomber-jackets",
+      "fit": "Regular",
+      "gender": "female",
+      "mock": true,
+      "status": "published",
+      "assetReview": "needs-retouch",
+      "modelGender": "female",
+      "variant": {
+        "id": "photo-048-v1",
+        "color": "Brown",
+        "priceMinor": 329000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-048.png",
+        "modelHover": "assets/mock/models/photo-048.png",
+        "skus": [
+          {
+            "id": "photo-048-XS",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XS",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-048-S",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "S",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-048-M",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "M",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-048-L",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "L",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-048-XL",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XL",
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [],
+      "completeLook": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ]
+    },
+    {
+      "id": "photo-049",
+      "slug": "black-denim-box-jacket",
+      "title": "Black Denim Box Jacket",
+      "category": "denim-jackets",
+      "fit": "Boxy",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "needs-retouch",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-049-v1",
+        "color": "Black",
+        "priceMinor": 329000,
+        "materialId": "demo-denim",
+        "productPng": "assets/mock/products/photo-049.png",
+        "modelHover": "assets/mock/models/photo-049.png",
+        "skus": [
+          {
+            "id": "photo-049-XS",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XS",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-049-S",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "S",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-049-M",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "M",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-049-L",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "L",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-049-XL",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XL",
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-022"
+      ],
+      "completeLook": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ]
+    },
+    {
+      "id": "photo-050",
+      "slug": "ivory-graphic-hoodie",
+      "title": "Ivory Graphic Hoodie",
+      "category": "hoodies",
+      "fit": "Relaxed",
+      "gender": "male",
+      "mock": true,
+      "status": "published",
+      "assetReview": "needs-retouch",
+      "modelGender": "male",
+      "variant": {
+        "id": "photo-050-v1",
+        "color": "Ivory",
+        "priceMinor": 199000,
+        "materialId": "demo-cotton",
+        "productPng": "assets/mock/products/photo-050.png",
+        "modelHover": "assets/mock/models/photo-050.png",
+        "skus": [
+          {
+            "id": "photo-050-XS",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XS",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-050-S",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "S",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-050-M",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "M",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-050-L",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "L",
+            "stockOnHand": 8,
+            "reserved": 0
+          },
+          {
+            "id": "photo-050-XL",
+            "waistLabel": null,
+            "lengthLabel": null,
+            "standardSize": "XL",
+            "stockOnHand": 8,
+            "reserved": 0
+          }
+        ]
+      },
+      "related": [
+        "photo-020",
+        "photo-021"
+      ],
+      "completeLook": [
+        "photo-001",
+        "photo-002",
+        "photo-003",
+        "photo-004",
+        "photo-005"
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "id": "demo-denim",
+      "mock": true,
+      "composition": {
+        "cotton": 98,
+        "elastane": 2
+      },
+      "description": "Illustrative stretch denim; not verified"
+    },
+    {
+      "id": "demo-cotton",
+      "mock": true,
+      "composition": {
+        "cotton": 100
+      },
+      "description": "Illustrative cotton; not verified"
+    }
+  ]
+}
